@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/opf-2026-q4-03-mees-regulations-offices-788/sitemap.xml
